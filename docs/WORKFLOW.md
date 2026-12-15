@@ -39,6 +39,6 @@
 2. 必须人工目检 1:1 裁切图：接触点、眨眼逐帧、极端偏转角、接缝前后与后层交界，确认零白线、零双影、零穿帮后再发布。
 
 ## 6. 新增壁纸发布步骤
-1. 在 `wallpapers/` 下按递增编号新建目录（如 `003-xxx/`），放入 `README.md`、`preview.jpg`、`pipeline/`（及可选 `interactive/`）。
+1. 在 `wallpapers/` 下按 `<系列>-<序号>-<主题>` 递增编号新建目录（如 `nikki-nikki-003-example/`），放入 `README.md`、`preview.jpg`、`pipeline/`（及可选 `interactive/`）。
 2. 更新根目录 `README.md` 画廊表格并提交推送。
-3. 使用 `tools/publish_release.sh` 发布该壁纸专属 Release（Tag 格式 `<编号-名称>-v1.0`），上传 4K MP4 及交互压缩包。
+3. 使用 `tools/publish_release.sh` 发布该壁纸专属 Release（Tag 格式 `<系列>-<序号>-<主题>-v1.0`，例如 `nikki-nikki-003-example-v1.0`），上传 4K MP4 及交互压缩包。

@@ -1,9 +1,9 @@
-# 002 · Nikki 海边比耶（Seaside）
+# nikki-002-seaside · Nikki 海边比耶（Seaside）
 
 ![preview](preview.jpg)
 
 ## 下载
-- **4K 无缝循环视频（3840×2160 / 30fps / 15s / 无声）**：[002-nikki-seaside-4k.mp4](https://github.com/RoB8080/live-wallpapers/releases/download/002-nikki-seaside-v1.0/002-nikki-seaside-4k.mp4)
+- **4K 无缝循环视频（3840×2160 / 30fps / 15s / 无声）**：[nikki-002-seaside-4k.mp4](https://github.com/RoB8080/live-wallpapers/releases/download/nikki-002-seaside-v1.0/nikki-002-seaside-4k.mp4)
 
 ## 动作与技术亮点
 - **静态场景绝对锁定**：左侧彩色气球、冰淇淋摊位、红白遮阳棚、跨海大桥桥体与钢索、海天线与沙滩静态区 100% 保持原像素不动。

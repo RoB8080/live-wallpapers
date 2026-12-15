@@ -1,10 +1,10 @@
-# 001 · Nikki 嘘（Shh）
+# nikki-001-shh · Nikki 嘘（Shh）
 
 ![preview](preview.jpg)
 
 ## 下载
-- **4K 无缝循环视频（3840×2160 / 30fps / 15s / 无声）**：[001-nikki-shh-4k.mp4](https://github.com/RoB8080/live-wallpapers/releases/download/001-nikki-shh-v1.0/001-nikki-shh-4k.mp4)
-- **HTML 鼠标交互壁纸包（支持 Muro / 浏览器直接打开）**：[001-nikki-shh-interactive.zip](https://github.com/RoB8080/live-wallpapers/releases/download/001-nikki-shh-v1.0/001-nikki-shh-interactive.zip)
+- **4K 无缝循环视频（3840×2160 / 30fps / 15s / 无声）**：[nikki-001-shh-4k.mp4](https://github.com/RoB8080/live-wallpapers/releases/download/nikki-001-shh-v1.0/nikki-001-shh-4k.mp4)
+- **HTML 鼠标交互壁纸包（支持 Muro / 浏览器直接打开）**：[nikki-001-shh-interactive.zip](https://github.com/RoB8080/live-wallpapers/releases/download/nikki-001-shh-v1.0/nikki-001-shh-interactive.zip)
 
 ## 动作与技术亮点
 - **实时鼠标交互版（`interactive/`）**：

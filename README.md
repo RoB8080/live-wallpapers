@@ -8,8 +8,8 @@
 
 | 编号 | 预览 | 名称 | 类型 | 规格 / 特点 | 下载（GitHub Releases） |
 |---:|:---:|---|---|---|---|
-| **001** | <img src="wallpapers/001-nikki-shh/preview.jpg" width="200" /> | [001-nikki-shh](wallpapers/001-nikki-shh/) | 4K 无缝循环视频 + **HTML 实时鼠标交互** | 3840×2160 / 30fps / 15s；AI 3D 眨眼、指尖贴唇零滑移、鼠标视线追踪、2.5D 转头与发束物理 | [4K MP4](https://github.com/RoB8080/live-wallpapers/releases/download/001-nikki-shh-v1.0/001-nikki-shh-4k.mp4) · [HTML 交互包](https://github.com/RoB8080/live-wallpapers/releases/download/001-nikki-shh-v1.0/001-nikki-shh-interactive.zip) |
-| **002** | <img src="wallpapers/002-nikki-seaside/preview.jpg" width="200" /> | [002-nikki-seaside](wallpapers/002-nikki-seaside/) | 4K 无缝循环视频 | 3840×2160 / 30fps / 15s；桥体/气球/海岸线锁定、桥后单向飘移积云、远景人物脚底固定微动、海风卷发 | [4K MP4](https://github.com/RoB8080/live-wallpapers/releases/download/002-nikki-seaside-v1.0/002-nikki-seaside-4k.mp4) |
+| **nikki-001-shh** | <img src="wallpapers/nikki-001-shh/preview.jpg" width="200" /> | [nikki-001-shh（嘘）](wallpapers/nikki-001-shh/) | 4K 无缝循环视频 + **HTML 实时鼠标交互** | 3840×2160 / 30fps / 15s；AI 3D 眨眼、指尖贴唇零滑移、鼠标视线追踪、2.5D 转头与发束物理 | [4K MP4](https://github.com/RoB8080/live-wallpapers/releases/download/nikki-001-shh-v1.0/nikki-001-shh-4k.mp4) · [HTML 交互包](https://github.com/RoB8080/live-wallpapers/releases/download/nikki-001-shh-v1.0/nikki-001-shh-interactive.zip) |
+| **nikki-002-seaside** | <img src="wallpapers/nikki-002-seaside/preview.jpg" width="200" /> | [nikki-002-seaside（海边比耶）](wallpapers/nikki-002-seaside/) | 4K 无缝循环视频 | 3840×2160 / 30fps / 15s；桥体/气球/海岸线锁定、桥后单向飘移积云、远景人物脚底固定微动、海风卷发 | [4K MP4](https://github.com/RoB8080/live-wallpapers/releases/download/nikki-002-seaside-v1.0/nikki-002-seaside-4k.mp4) |
 
 ## macOS 使用方式
 
@@ -30,12 +30,12 @@ live-wallpapers/
 │   ├── publish_release.sh          # 一壁纸一 Release 发布辅助脚本
 │   └── requirements.txt            # Python 依赖
 └── wallpapers/
-    ├── 001-nikki-shh/              # 编号从 001 起递增，每张壁纸独立目录
+    ├── nikki-001-shh/                  # 按 <系列>-<序号>-<主题> 递增编号，每张壁纸独立目录
     │   ├── README.md
     │   ├── preview.jpg
     │   ├── interactive/            # 轻量开箱即用 HTML 交互版（直接入库）
     │   └── pipeline/               # 拆件、4K 渲染与交互导出脚本
-    └── 002-nikki-seaside/
+    └── nikki-002-seaside/
         ├── README.md
         ├── preview.jpg
         └── pipeline/
@@ -44,6 +44,6 @@ live-wallpapers/
 ## 制作与分发规范
 
 - 完整制作流程与踩坑经验见 [docs/WORKFLOW.md](docs/WORKFLOW.md)。
-- **分发策略（一壁纸一 Release）**：每张壁纸使用独立 Tag（`<编号-名称>-v<版本>`，例如 `001-nikki-shh-v1.0`）发布其 4K MP4 与交互压缩包，后续新增壁纸无需重传历史文件，仓库本身始终保持轻量。
+- **分发策略（一壁纸一 Release）**：每张壁纸使用独立 Tag（`<系列>-<序号>-<主题>-v<版本>`，例如 `nikki-001-shh-v1.0`）发布其 4K MP4 与交互压缩包，后续新增壁纸无需重传历史文件，仓库本身始终保持轻量。
 
 > **免责声明**：本仓库收录的部分壁纸基于游戏截图二次创作，仅用于个人学习、技术研究与非商业桌面美化，原始角色与美术素材版权归原著作权方所有。
