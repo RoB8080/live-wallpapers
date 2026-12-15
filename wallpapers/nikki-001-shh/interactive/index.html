@@ -214,6 +214,22 @@
   let loaded = 0;
   const layerKeys = Object.keys(RIG.layers);
 
+  // Runtime user settings (also tunable via Wallpaper Engine project.json sliders)
+  const cfg = {
+    eyeScale: 1.0,
+    headScale: 1.0,
+    blinkEnabled: true,
+    idleEnabled: true
+  };
+  window.wallpaperPropertyListener = {
+    applyUserProperties(props) {
+      if (props.eye_range)     cfg.eyeScale = Number(props.eye_range.value) / 100;
+      if (props.head_range)    cfg.headScale = Number(props.head_range.value) / 100;
+      if (props.blink_enabled) cfg.blinkEnabled = Boolean(props.blink_enabled.value);
+      if (props.idle_enabled)  cfg.idleEnabled = Boolean(props.idle_enabled.value);
+    }
+  };
+
   // Pointer state in normalized [-1, 1] relative to Nikki's face center (~0.48, 0.40)
   let targetX = 0, targetY = 0;
   let lastPointerMs = performance.now();
@@ -245,7 +261,7 @@
   }
 
   function getBlinkProgress(dt, nowSec) {
-    if (!blinkState.active && nowSec >= blinkState.nextAt) {
+    if (cfg.blinkEnabled && !blinkState.active && nowSec >= blinkState.nextAt) {
       triggerBlink(nowSec);
     }
     if (!blinkState.active) return 0;
@@ -323,7 +339,7 @@
     let aimX = targetX;
     let aimY = targetY;
     const idleSec = (nowMs - lastPointerMs) * 0.001;
-    if (idleSec > 5.5) {
+    if (cfg.idleEnabled && idleSec > 5.5) {
       const blend = Math.min(1, (idleSec - 5.5) / 2.5);
       const idleX = 0.28 * Math.sin(t * 0.42) + 0.12 * Math.sin(t * 0.91 + 1.2);
       const idleY = 0.16 * Math.sin(t * 0.33 + 0.7);
@@ -331,10 +347,10 @@
       aimY = aimY * (1 - blend) + idleY * blend;
     }
 
-    const gx = stepSpring(sEyeX, aimX, dt);
-    const gy = stepSpring(sEyeY, aimY, dt);
-    const hx = stepSpring(sHeadX, aimX, dt);
-    const hy = stepSpring(sHeadY, aimY, dt);
+    const gx = stepSpring(sEyeX, aimX, dt) * cfg.eyeScale;
+    const gy = stepSpring(sEyeY, aimY, dt) * cfg.eyeScale;
+    const hx = stepSpring(sHeadX, aimX, dt) * cfg.headScale;
+    const hy = stepSpring(sHeadY, aimY, dt) * cfg.headScale;
     const hairLag = stepSpring(sHairLag, hx, dt);
 
     // Organic asymmetric breathing (inhale ~1.8s, hold, slower exhale ~2.4s)

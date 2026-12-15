@@ -1,0 +1,41 @@
+{
+  "title": "nikki-001-shh · Nikki 嘘 (Interactive)",
+  "description": "Live2D-style interactive 2.5D wallpaper with mouse eye tracking, rigid head/shh-hand motion, secondary hair physics, and natural AI 3D blinking.",
+  "file": "index.html",
+  "preview": "preview.jpg",
+  "type": "web",
+  "general": {
+    "properties": {
+      "eye_range": {
+        "order": 1,
+        "text": "视线追踪幅度 / Eye Tracking (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 150,
+        "editable": true
+      },
+      "head_range": {
+        "order": 2,
+        "text": "转头与视差幅度 / Head Turn (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 150,
+        "editable": true
+      },
+      "blink_enabled": {
+        "order": 3,
+        "text": "自动自然眨眼 / Auto Blink",
+        "type": "bool",
+        "value": true
+      },
+      "idle_enabled": {
+        "order": 4,
+        "text": "静止自动轻缓巡视 / Idle Look-Around",
+        "type": "bool",
+        "value": true
+      }
+    }
+  }
+}
