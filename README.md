@@ -47,6 +47,7 @@ live-wallpapers/
 
 ## 制作与分发规范
 
+- **仓库内 Agent Skill**：[.agents/skills/make-live-wallpaper/SKILL.md](.agents/skills/make-live-wallpaper/SKILL.md)（AI Agent 在本仓库工作时可自动加载，按标准流程制作并发布新壁纸）。
 - 完整制作流程与踩坑经验见 [docs/WORKFLOW.md](docs/WORKFLOW.md)。
 - **分发策略（一壁纸一 Release）**：每张壁纸使用独立 Tag（`<系列>-<序号>-<主题>-v<版本>`，例如 `nikki-001-shh-v1.0`）发布其 4K MP4 与交互压缩包，后续新增壁纸无需重传历史文件，仓库本身始终保持轻量。
 
